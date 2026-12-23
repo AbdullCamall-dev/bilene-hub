@@ -1,0 +1,661 @@
+<!DOCTYPE html><html lang="pt" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilene Hub — Refúgio de Paz e Sossego | Praia do Bilene, Moçambique</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-oceano-profundo': '#0B3C5D',
+        'turquesa-lagoa': '#2EC4B6',
+        'turquesa-claro': '#48CAE4',
+        'bege-areia': '#F4EBD0',
+        'branco-quente': '#FAF7F2',
+        'verde-tropical': '#1B7A43',
+        'texto-escuro': '#1E293B',
+        'white': '#FFFFFF',
+        'primary': '#0B3C5D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#CEE5FF',
+        'on-primary-container': '#001D32',
+        'secondary': '#2EC4B6',
+        'on-secondary': '#00201D',
+        'secondary-container': '#B3FFF4',
+        'on-secondary-container': '#00201D',
+        'tertiary': '#1B7A43',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#C3FFCE',
+        'on-tertiary-container': '#00210D',
+        'surface': '#FAF7F2',
+        'on-surface': '#1E293B',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F3F0EB',
+        'surface-container': '#F4EBD0',
+        'surface-container-high': '#E5E2DD',
+        'on-surface-variant': '#474743',
+        'outline': '#787773',
+        'outline-variant': '#C8C6C2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-on-secondary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Navbar Fixa/Transparente sobre o Hero -->
+    <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-colors duration-surface-enter bg-primary/85 border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Logótipo BH circular com palmeira e ondas + BILENE HUB -->
+        <a href="#inicio" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary rounded-full">
+          <div class="h-11 w-11 rounded-full bg-secondary flex items-center justify-center text-on-secondary shadow-sm shrink-0">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.35"></circle>
+              <path d="M16 7C14.2 10 14 14 14.5 18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+              <path d="M16 8.5C13 7 10 8 8.5 10.5M16 8.5C19 7 22 8 23.5 10.5M16 8.5C14.5 5.5 11.5 5 9.5 6.5M16 8.5C17.5 5.5 20.5 5 22.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M7 21.5C9.5 19.5 12 23.5 14.5 21.5C17 19.5 19.5 23.5 22 21.5C23.5 20.3 24.5 20.5 25 21.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+              <path d="M9 25C11.5 23.5 14 26.5 16.5 25C19 23.5 21.5 26.5 23.5 25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-label-lg tracking-wider text-on-primary uppercase" data-design-text-token="label-lg">BILENE HUB</span>
+            <span class="font-body text-label-sm text-secondary-container" data-design-text-token="label-sm">BH • Praia do Bilene</span>
+          </div>
+        </a>
+
+        <!-- Links de Navegação -->
+        <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#inicio" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Início</a>
+          <a href="#acomodacoes" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Acomodações</a>
+          <a href="#actividades" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Actividades</a>
+          <a href="#galeria" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Galeria</a>
+          <a href="#localizacao" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Localização</a>
+        </nav>
+
+        <!-- Botão CTA Primário em Turquesa -->
+        <a href="#contactos" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-secondary px-gutter-lg py-3 font-body text-label-lg text-on-secondary shadow-sm transition-colors duration-state-change ease-state-change hover:bg-turquesa-claro focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white shrink-0">
+          <span data-design-text-token="label-lg">Reservar Agora</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. Hero Section (Full-screen) -->
+      <section id="inicio" class="relative min-h-[1024px] flex items-center justify-center overflow-hidden pt-20" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAW0LLxsyzvDw8K1eVcDcoAkXaO0Z8h4ZnIGC3dgr56vpH42mvqV2xVsB8WaL8VEShpp7TuuwLJTJHwFSFzB-Xf47Txuwc6WYYtHYHVZHz-nZ5u8RgbHPX1oOufRQ_EFOFS10KZEbnAhSNXThfaDAGmDkfnoEb6HEpYyrpkTFmdkNCUSnbvqPj8QW1vPcI4p02XYmf7Zi9cHF2gkOqCXseyEhCpnJbwhfl4URHibZHxnVpe4B2s6woBNrLWHg" alt="Vista panorâmica da lagoa do Bilene com dunas ao pôr do sol e embarcações ao longe" class="absolute inset-0 h-full w-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/55 to-primary/85"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-gutter-xl py-section-lg text-center flex flex-col items-center gap-gutter-lg">
+          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container px-gutter-md py-2 font-body text-label-md uppercase tracking-widest text-on-secondary-container">
+            PRAIA DO BILENE • MOÇAMBIQUE
+          </span>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg text-on-primary max-w-3xl text-balance">
+            Reserve já o seu pedaço de paraíso!
+          </h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-primary/95 max-w-2xl text-pretty">
+            Refúgio de paz e sossego com acomodações modernas, vista panorâmica para a lagoa e aventura sem fim.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+            <a href="#acomodacoes" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-secondary px-gutter-xl py-3.5 font-body text-label-lg text-on-secondary shadow-md transition-colors duration-state-change ease-state-change hover:bg-turquesa-claro focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              <span data-design-text-token="label-lg">Explorar Acomodações</span>
+            </a>
+
+            <a href="#contactos" class="inline-flex items-center justify-center rounded-full border-2 border-on-primary bg-primary/40 px-gutter-xl py-3.5 font-body text-label-lg text-on-primary transition-colors duration-state-change ease-state-change hover:bg-on-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">
+              <span data-design-text-token="label-lg">Falar Connosco</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Secção "Acomodações Confortáveis" -->
+      <section id="acomodacoes" class="py-section-lg bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-body text-label-md uppercase tracking-widest text-tertiary" data-design-text-token="label-md">
+                Acomodações Confortáveis
+              </span>
+              <h2 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+                O que oferecemos
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Casas pensadas para o descanso absoluto entre a brisa da lagoa e a serenidade da natureza costeira.
+              </p>
+            </div>
+
+            <!-- Destaques -->
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <div class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-container px-gutter-md py-2 text-on-surface">
+                <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">king_bed</span>
+                <span class="font-body text-label-md" data-design-text-token="label-md">Comodidades modernas</span>
+              </div>
+              <div class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-container px-gutter-md py-2 text-on-surface">
+                <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">water</span>
+                <span class="font-body text-label-md" data-design-text-token="label-md">Vista panorâmica para a lagoa</span>
+              </div>
+              <div class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-container px-gutter-md py-2 text-on-surface">
+                <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">park</span>
+                <span class="font-body text-label-md" data-design-text-token="label-md">Jardim tropical sereno e privado</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Grelha de 3 cards -->
+          <div id="galeria" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+
+            <!-- Card 1: Casa Lagoa Vista -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGass_VIi5Wq6DlG5DhX5iBcoAV-z0eBtyGE8QIy4PxznMo8gpxDzkKWJPBRA6LrZYVyFRC0ol_QIZaJI4ERBNGxAQbYW3v6B5EGUyy1TH8OmHq_kSC66hRqTW26xHtCohsiyU7ZdUO4ZyX-lasfNLPQKxzLlewWiBaJLH6aABUpSlxEquFfWZNPqvyNtkzz23Lxa5vaA7P9M_asyMqDnS71LmygIS4ETgBN_qhOTmlIYG8jcziImSj7M" alt="Casa Lagoa Vista com deck panorâmico sobre a lagoa do Bilene" class="h-full w-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h3 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Casa Lagoa Vista</h3>
+                      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Vista panorâmica • Deck privado</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1 rounded-full bg-secondary-container px-3 py-1 font-body text-label-sm text-on-secondary-container shrink-0" data-design-text-token="label-sm">
+                      <span class="material-symbols-outlined" style="font-size: 14px;" aria-hidden="true">group</span>
+                      6 hóspedes
+                    </span>
+                  </header>
+
+                  <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                    Terraço amplo voltado para a lagoa com sala luminosa, cozinha equipada e acesso direto à margem.
+                  </p>
+
+                  <!-- Ícones de Comodidades -->
+                  <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t border-outline-variant/50">
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">wifi</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Wi-Fi</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">ac_unit</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Ar Condicionado</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">pool</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Piscina</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">local_parking</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Estacionamento</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="../accommodation-details-desktop/AccommodationDetailsDesktop.html" class="w-full inline-flex items-center justify-center rounded-full bg-primary px-gutter-lg py-3 font-body text-label-lg text-on-primary transition-colors duration-state-change hover:opacity-90">
+                  <span data-design-text-token="label-lg">Consultar Disponibilidade</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Card 2: Refúgio Tropical -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIL-FU2hW7OwvWefpEWwgWfSSaSCmX7MXDOB8Cttoap7U0m5fauQG-safwbOsoJme2hzIjuYQQZdGn9UcO96tO5xFAuDM1f2zR5ItvhPgOf1sISa9En9bOA3lLgal_FTPhIpWrpqPuwsZZsVNpSeL1eUAW_PVJgvj0wIL-JvVjsH9lrSZn6D5oQ_5iNAbxTrrydWnt3oztvjxW5Arw52sFVXzuKmrqqYaPau0lib0_jEwgMdFJM-X0jvg" alt="Refúgio Tropical rodeado por jardim privado e piscina" class="h-full w-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h3 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Refúgio Tropical</h3>
+                      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Jardim privado • Piscina serena</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1 rounded-full bg-secondary-container px-3 py-1 font-body text-label-sm text-on-secondary-container shrink-0" data-design-text-token="label-sm">
+                      <span class="material-symbols-outlined" style="font-size: 14px;" aria-hidden="true">group</span>
+                      4 hóspedes
+                    </span>
+                  </header>
+
+                  <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                    Envolvida por palmeiras e vegetação nativa, ideal para casais ou famílias em busca de sossego absoluto.
+                  </p>
+
+                  <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t border-outline-variant/50">
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">wifi</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Wi-Fi</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">ac_unit</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Ar Condicionado</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">yard</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Jardim Privado</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">local_parking</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Estacionamento</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="../accommodation-details-desktop/AccommodationDetailsDesktop.html" class="w-full inline-flex items-center justify-center rounded-full bg-primary px-gutter-lg py-3 font-body text-label-lg text-on-primary transition-colors duration-state-change hover:opacity-90">
+                  <span data-design-text-token="label-lg">Consultar Disponibilidade</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Card 3: Villa Duna -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMur3hn89jo6Wwsz9nton-aFtu3pTfZPcxuDBveK5GgJPSFvwxq7u1ikr7ocJ3FnsFPM5zceGuKu7EKjeTyOi21e9hDz1SRCnVHZbV-cUqRG5wTr95Lo95NAGXM3jTtM1DBwrjgldj_I-cHV5gq_9loe1UBTp1qo7uojl06C5vQD7QHvMldu6jQH9SKLdocTVbCbhuA55LPmj3ccFt9-p8wQuFc-NyDNdyAIRQIkmTuFdcfg" alt="Villa Duna moderna junto às dunas douradas do Bilene" class="h-full w-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h3 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Villa Duna</h3>
+                      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Junto às dunas • 3 Suítes</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1 rounded-full bg-secondary-container px-3 py-1 font-body text-label-sm text-on-secondary-container shrink-0" data-design-text-token="label-sm">
+                      <span class="material-symbols-outlined" style="font-size: 14px;" aria-hidden="true">group</span>
+                      8 hóspedes
+                    </span>
+                  </header>
+
+                  <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                    Arquitetura contemporânea junto às dunas com área de lazer exterior, churrasqueira e vista deslumbrante.
+                  </p>
+
+                  <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t border-outline-variant/50">
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">wifi</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Wi-Fi</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">ac_unit</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Ar Condicionado</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">pool</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Piscina &amp; Jardim</span>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+                      <span class="material-symbols-outlined text-tertiary" style="font-size: 18px;" aria-hidden="true">local_parking</span>
+                      <span class="font-body text-body-sm" data-design-text-token="body-sm">Estacionamento</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="../accommodation-details-desktop/AccommodationDetailsDesktop.html" class="w-full inline-flex items-center justify-center rounded-full bg-primary px-gutter-lg py-3 font-body text-label-lg text-on-primary transition-colors duration-state-change hover:opacity-90">
+                  <span data-design-text-token="label-lg">Consultar Disponibilidade</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Secção "Actividades Aquáticas e de Aventura" (Fundo Bege Areia #F4EBD0) -->
+      <section id="actividades" class="py-section-lg bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col items-center text-center gap-gutter-sm max-w-2xl mx-auto">
+            <span class="font-body text-label-md uppercase tracking-widest text-tertiary" data-design-text-token="label-md">
+              Experiências na Lagoa e Dunas
+            </span>
+            <h2 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+              Actividades Aquáticas e de Aventura
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Do sossego das águas mornas da lagoa à adrenalina das dunas douradas de Moçambique.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+            <!-- Bloco 1: Jet-ski -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhuxs-t1wOAXvBWbscawcE5gtpTthlQatIW-gELgPdEdcLKj4eegQlI73-MAuQAfS64SnYVfiQyiYxBkGtKxnfg4iTFeN0UoKcoSAoBiiDhHPVoMsZTi8d4OEnlQ7CsdWjRERNdEiaf2BwbkUru01IErbF-1k4UjcOP8kWjb9wwg2vhKSNwJaKOwiCem6m-eRtgVnk6LNZkGMSuaCTRwLb9AvHSdcb4xZ0oOwa5tRRysS02R2iueYsMA" alt="Passeios de Jet-ski emocionantes na lagoa do Bilene" class="h-full w-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="h-11 w-11 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined" style="font-size: 22px;" aria-hidden="true">surfing</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">
+                  Passeios de Jet-ski emocionantes na lagoa
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Deslize pelas águas cristalinas e tranquilas da lagoa com equipamentos modernos e acompanhamento seguro.
+                </p>
+              </div>
+            </article>
+
+            <!-- Bloco 2: Barco -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDc1jDCsgqQ67iANSTZ8ZryiaRY_0nhzV1-f7PZmAntxHWsuDBi-VP2aqufkU64yI7VomAoIyQkM0DS9KzgC7-hwS13nM5FqVACD3avuDrKZEs7jvJe5Et2tMiaQgoiKcT8hRw50gAJCKHgp-bQc6i_bdt8NJzuGgQ2muADB3YkrLTdbqLXSfQ_3TGh6y9KxeKjZczmIsiSlswTIfkEpyF8IRq2qAW_jU5opU07qZQnhIv0C1og0g" alt="Passeios de Barco e observação da natureza no Bilene" class="h-full w-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="h-11 w-11 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined" style="font-size: 22px;" aria-hidden="true">directions_boat</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">
+                  Passeios de Barco e observação da natureza
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Navegue até à barra do Bilene ao pôr do sol, observe aves costeiras e descubra bancos de areia isolados.
+                </p>
+              </div>
+            </article>
+
+            <!-- Bloco 3: Motas off-road -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div class="aspect-[4/3] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDab0r9wF03Wn-EqHgSeLEpmU58vKD3BqXigaJCQtPe645MrBPcq936DZVqH2eemnEKRMx6_NAL2I08HOAq3-8xN7_FZLxSn5uUFHC4LCAfdXK0lSQg6---JcLJBa07PNBKIHqIrPS8sRFu5qNoLY4ct-2lEdRT0gsaCry4kBd2Nm_cSjf-m8iiw8X8kyC-MxCrDPBdk5g3ewGVa-0SU4uBo_Oz5oxC9AWCBq1MGab5dadnnnbUBpJKliOtQA" alt="Excursões de Motas off-road nas dunas da Praia do Bilene" class="h-full w-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="h-11 w-11 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined" style="font-size: 22px;" aria-hidden="true">two_wheeler</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">
+                  Excursões de Motas (off-road) nas dunas
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Trilhos panorâmicos pelas dunas douradas entre a lagoa e o Oceano Índico com paragens para fotografia.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="flex justify-center pt-gutter-sm">
+            <a href="https://wa.me/258845339421" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary px-gutter-xl py-3.5 font-body text-label-lg text-on-primary shadow-sm transition-colors duration-state-change hover:opacity-90">
+              <span class="material-symbols-outlined text-secondary" style="font-size: 20px;" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Personalizar Experiência no WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Banner "Chamada para Ação" (Estilo bilhete/postal turquesa) -->
+      <section class="py-section-lg bg-surface">
+        <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl">
+          <div class="relative overflow-hidden rounded-2xl bg-secondary p-gutter-md lg:p-gutter-xl shadow-md">
+            <div class="rounded-md border-2 border-dashed border-on-secondary/25 p-gutter-lg lg:p-gutter-xl flex flex-col lg:flex-row items-center justify-between gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-sm max-w-2xl">
+                <div class="inline-flex items-center gap-gutter-xs text-on-secondary">
+                  <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">confirmation_number</span>
+                  <span class="font-body text-label-md uppercase tracking-widest" data-design-text-token="label-md">Postal da Lagoa • Bilene Hub</span>
+                </div>
+                <h2 class="font-headline text-headline-lg text-on-secondary text-balance" data-design-text-token="headline-lg">
+                  Planeie a sua Escapadinha Perfeita!
+                </h2>
+                <p class="font-body text-body-lg text-on-secondary/90 text-pretty" data-design-text-token="body-lg">
+                  Estamos à sua espera para umas férias inesquecíveis.
+                </p>
+              </div>
+
+              <a href="https://wa.me/258845339421" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary px-gutter-xl py-4 font-body text-label-lg text-on-primary shadow-sm transition-colors duration-state-change hover:opacity-90 shrink-0">
+                <span class="material-symbols-outlined text-secondary" style="font-size: 20px;" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Reservar via WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Secção "Contacte-nos & Localização" -->
+      <section id="localizacao" class="py-section-lg bg-surface-container-low">
+        <div id="contactos" class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-start">
+
+          <!-- Coluna Esquerda: Informações de Contacto + Formulário Minimalista -->
+          <div class="flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-body text-label-md uppercase tracking-widest text-tertiary" data-design-text-token="label-md">
+                Reservas &amp; Informações
+              </span>
+              <h2 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+                Contacte-nos &amp; Localização
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Envie-nos as datas pretendidas e o número de hóspedes para receber disponibilidade imediata.
+              </p>
+            </div>
+
+            <!-- Cartões de Informação Direta -->
+            <div class="grid grid-cols-1 gap-gutter-sm rounded-2xl bg-surface-container-lowest p-gutter-lg shadow-sm">
+              <div class="flex items-center gap-gutter-md">
+                <span class="h-10 w-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">call</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-body text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Reservas &amp; Informações</span>
+                  <span class="font-body text-label-lg text-primary tabular-nums" data-design-text-token="label-lg">+258 84 533 9421 | +258 84 912 5615</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant/50">
+                <span class="h-10 w-10 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">location_on</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-body text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Localização</span>
+                  <span class="font-body text-label-lg text-primary" data-design-text-token="label-lg">Praia do Bilene, Gaza, Moçambique</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant/50">
+                <span class="h-10 w-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">photo_camera</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-body text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Instagram</span>
+                  <span class="font-body text-label-lg text-primary" data-design-text-token="label-lg">@BileneHub</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Formulário Minimalista -->
+            <form class="rounded-2xl bg-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md" onsubmit="event.preventDefault(); document.getElementById(&#39;form-feedback&#39;).classList.remove(&#39;hidden&#39;);">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Nome</span>
+                  <input type="text" required placeholder="O seu nome" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-secondary">
+                </label>
+
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Telefone</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-on-surface-variant" style="font-size: 18px;">call</span>
+                    <input type="tel" required placeholder="+258 84 000 0000" inputmode="tel" class="w-full rounded-DEFAULT border border-outline-variant bg-surface pl-10 pr-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-secondary">
+                  </div>
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Datas</span>
+                  <input type="text" placeholder="Ex: 15 Dez – 20 Dez" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-secondary">
+                </label>
+
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Nº Hóspedes</span>
+                  <input type="number" min="1" max="16" placeholder="Ex: 4" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-secondary">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Mensagem</span>
+                <textarea rows="3" placeholder="Indique a casa pretendida ou actividades de interesse..." class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-secondary"></textarea>
+              </label>
+
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center rounded-full bg-secondary px-gutter-lg py-3.5 font-body text-label-lg text-on-secondary shadow-sm transition-colors duration-state-change hover:bg-turquesa-claro">
+                <span data-design-text-token="label-lg">Enviar Pedido de Reserva</span>
+              </button>
+
+              <p id="form-feedback" class="hidden rounded-DEFAULT bg-tertiary-container px-gutter-md py-2.5 font-body text-body-sm text-on-tertiary-container" data-design-text-token="body-sm">
+                Obrigado! O seu pedido foi registado. Entraremos em contacto brevemente via WhatsApp.
+              </p>
+            </form>
+          </div>
+
+          <!-- Coluna Direita: Foto da Localização + Pin Estilizado -->
+          <div class="flex flex-col gap-gutter-md">
+            <div class="overflow-hidden rounded-2xl shadow-sm bg-primary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGNW2L_RP5ELpvNSNg2ZD-pNUmzqlTtZTq7qVJjo1DVigZHA8B2kGVuNP5tbZTWSrKYY9hqD5lxwbkgNs3r8sMCYfQnGfkp27FP8o5SWHk85ozLgxFHYjjNTUslpRKINNzPRo7vroK3hDSA7vZULtfSYKjtOug1Puswggk-lzTCNx88OZuiBQMDk_M9YFwvxwJevsmUT_nbnbmYpXRKxzCm4TtqGrxNFjWydYjTSUKtx3YHT_vKs-P9kYPLEL0XQ" alt="Vista aérea da Praia do Bilene, Gaza, Moçambique" class="w-full aspect-[4/3] object-cover">
+              <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-secondary-container" data-design-text-token="label-sm">Gaza • Moçambique</span>
+                  <h3 class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Praia do Bilene</h3>
+                  <p class="font-body text-body-sm text-on-primary/90" data-design-text-token="body-sm">Lagoa de águas calmas a 2h30 de Maputo</p>
+                </div>
+                <div class="h-12 w-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-md shrink-0">
+                  <span class="material-symbols-outlined" style="font-size: 24px;" aria-hidden="true">explore</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="bg-primary text-on-primary py-section-sm border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-start">
+          <!-- Marca em branco -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="h-10 w-10 rounded-full bg-on-primary text-primary flex items-center justify-center shrink-0">
+                <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <path d="M16 7C14.2 10 14 14 14.5 18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                  <path d="M16 8.5C13 7 10 8 8.5 10.5M16 8.5C19 7 22 8 23.5 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                  <path d="M7 21.5C9.5 19.5 12 23.5 14.5 21.5C17 19.5 19.5 23.5 22 21.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">BILENE HUB</span>
+            </div>
+            <p class="font-body text-body-sm text-on-primary/80 max-w-xs" data-design-text-token="body-sm">
+              Refúgio de Paz e Sossego na Praia do Bilene, Gaza, Moçambique.
+            </p>
+          </div>
+
+          <!-- Links rápidos -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-md uppercase tracking-wider text-secondary-container" data-design-text-token="label-md">Links Rápidos</span>
+            <nav aria-label="Links do rodapé" class="flex flex-col gap-gutter-xs">
+              <a href="#inicio" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Início</a>
+              <a href="#acomodacoes" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Acomodações</a>
+              <a href="#actividades" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Actividades</a>
+              <a href="#galeria" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Galeria</a>
+              <a href="#localizacao" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Localização</a>
+            </nav>
+          </div>
+
+          <!-- Contactos -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-md uppercase tracking-wider text-secondary-container" data-design-text-token="label-md">Contactos</span>
+            <p class="font-body text-body-sm text-on-primary/85 tabular-nums" data-design-text-token="body-sm">+258 84 533 9421 | +258 84 912 5615</p>
+            <p class="font-body text-body-sm text-on-primary/85" data-design-text-token="body-sm">Instagram: @BileneHub</p>
+            <p class="font-body text-body-sm text-on-primary/85" data-design-text-token="body-sm">Praia do Bilene, Gaza, Moçambique</p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-white/15 flex items-center justify-between">
+          <p class="font-body text-body-sm text-on-primary/75" data-design-text-token="body-sm">
+            © 2026 Bilene Hub — Refúgio de Paz e Sossego. Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

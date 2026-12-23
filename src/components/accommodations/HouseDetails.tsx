@@ -1,0 +1,11 @@
+import type { LucideIcon } from "lucide-react";
+import { AirVent, Bath, BedDouble, Car, Circle, Coffee, ShowerHead, Sun, Trees, Tv, Users, Utensils, Waves, Wifi, Wind, Check } from "lucide-react";
+import type { Accommodation } from "@/data/accommodations";
+import { Badge } from "@/components/ui/badge";
+import { formatMZN } from "@/lib/booking";
+
+const iconMap: Record<string, LucideIcon> = { Wifi, AirVent, Waves, Trees, Car, Users, BedDouble, Bath, Utensils, Tv, Wind, Sun, Coffee, ShowerHead };
+
+export function HouseDetails({ accommodation }: { accommodation: Accommodation }) {
+  return <section aria-labelledby="house-title"><p className="text-sm font-bold tracking-[0.18em] text-tropical uppercase">Estadia no Bilene</p><h1 id="house-title" className="mt-3 font-heading text-4xl text-ocean sm:text-5xl">{accommodation.name}</h1><div className="mt-5 flex flex-wrap gap-2"><Badge variant="secondary" className="bg-sand text-ocean"><Users aria-hidden="true" />Até {accommodation.maxGuests} hóspedes</Badge><Badge variant="secondary" className="bg-sand text-ocean"><BedDouble aria-hidden="true" />{accommodation.bedrooms} quartos</Badge>{accommodation.bathrooms > 0 && <Badge variant="secondary" className="bg-sand text-ocean"><Bath aria-hidden="true" />{accommodation.bathrooms} casas de banho</Badge>}</div><p className="mt-6 max-w-3xl text-lg leading-8 text-ocean/75">{accommodation.description}</p><div className="mt-7 flex flex-wrap gap-x-5 gap-y-2">{accommodation.highlights.map((highlight) => <span key={highlight} className="inline-flex items-center gap-2 text-sm font-semibold text-ocean"><Check className="size-4 text-tropical" aria-hidden="true" />{highlight}</span>)}</div><div className="mt-10 border-t border-ocean/10 pt-8"><h2 className="font-heading text-2xl text-ocean">Comodidades</h2><div className="mt-5 grid gap-3 sm:grid-cols-2">{accommodation.amenities.map((amenity) => { const Icon = iconMap[amenity.icon] ?? Circle; return <div key={amenity.label} className="flex items-center gap-3 rounded-xl bg-warm p-3 text-sm font-medium text-ocean"><Icon className="size-5 text-tropical" aria-hidden="true" />{amenity.label}</div>; })}</div></div><p className="mt-10 text-ocean"><span className="font-heading text-3xl">{formatMZN(accommodation.pricePerNightMZN)}</span><span className="ml-2 text-sm text-ocean/65">por noite</span></p></section>;
+}

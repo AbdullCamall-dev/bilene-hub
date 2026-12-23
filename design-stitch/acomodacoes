@@ -1,0 +1,549 @@
+<!DOCTYPE html><html lang="pt" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Lagoa Vista — Detalhes &amp; Reserva | Bilene Hub</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-oceano-profundo': '#0B3C5D',
+        'turquesa-lagoa': '#2EC4B6',
+        'turquesa-claro': '#48CAE4',
+        'bege-areia': '#F4EBD0',
+        'branco-quente': '#FAF7F2',
+        'verde-tropical': '#1B7A43',
+        'texto-escuro': '#1E293B',
+        'white': '#FFFFFF',
+        'primary': '#0B3C5D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#CEE5FF',
+        'on-primary-container': '#001D32',
+        'secondary': '#2EC4B6',
+        'on-secondary': '#00201D',
+        'secondary-container': '#B3FFF4',
+        'on-secondary-container': '#00201D',
+        'tertiary': '#1B7A43',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#C3FFCE',
+        'on-tertiary-container': '#00210D',
+        'surface': '#FAF7F2',
+        'on-surface': '#1E293B',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F3F0EB',
+        'surface-container': '#F4EBD0',
+        'surface-container-high': '#E5E2DD',
+        'on-surface-variant': '#474743',
+        'outline': '#787773',
+        'outline-variant': '#C8C6C2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-on-secondary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Navbar (Shell idêntico ao Desktop) -->
+    <header id="site-header" class="sticky top-0 inset-x-0 z-40 bg-primary border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../bilene-hub-desktop/BileneHubDesktop.html#inicio" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary rounded-full">
+          <div class="h-11 w-11 rounded-full bg-secondary flex items-center justify-center text-on-secondary shadow-sm shrink-0">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.35"></circle>
+              <path d="M16 7C14.2 10 14 14 14.5 18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+              <path d="M16 8.5C13 7 10 8 8.5 10.5M16 8.5C19 7 22 8 23.5 10.5M16 8.5C14.5 5.5 11.5 5 9.5 6.5M16 8.5C17.5 5.5 20.5 5 22.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M7 21.5C9.5 19.5 12 23.5 14.5 21.5C17 19.5 19.5 23.5 22 21.5C23.5 20.3 24.5 20.5 25 21.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+              <path d="M9 25C11.5 23.5 14 26.5 16.5 25C19 23.5 21.5 26.5 23.5 25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-label-lg tracking-wider text-on-primary uppercase" data-design-text-token="label-lg">BILENE HUB</span>
+            <span class="font-body text-label-sm text-secondary-container" data-design-text-token="label-sm">BH • Praia do Bilene</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#inicio" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Início</a>
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#acomodacoes" class="font-body text-label-lg text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Acomodações</a>
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#actividades" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Actividades</a>
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#galeria" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Galeria</a>
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#localizacao" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Localização</a>
+        </nav>
+
+        <button type="button" onclick="openBookingModal()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-secondary px-gutter-lg py-3 font-body text-label-lg text-on-secondary shadow-sm transition-colors duration-state-change ease-state-change hover:bg-turquesa-claro shrink-0">
+          <span data-design-text-token="label-lg">Reservar Agora</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 py-section-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Barra de Navegação Contextual & Seletor de Casa -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#acomodacoes" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-primary hover:text-tertiary transition-colors">
+            <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Voltar às Acomodações</span>
+          </a>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Selecionar acomodação">
+            <button type="button" onclick="selectProperty(&#39;lagoa&#39;)" id="tab-lagoa" class="rounded-full bg-primary px-gutter-md py-2 font-body text-label-md text-on-primary shadow-sm transition-colors">
+              <span data-design-text-token="label-md">Casa Lagoa Vista</span>
+            </button>
+            <button type="button" onclick="selectProperty(&#39;tropical&#39;)" id="tab-tropical" class="rounded-full bg-surface-container px-gutter-md py-2 font-body text-label-md text-on-surface hover:bg-surface-container-high transition-colors">
+              <span data-design-text-token="label-md">Refúgio Tropical</span>
+            </button>
+            <button type="button" onclick="selectProperty(&#39;duna&#39;)" id="tab-duna" class="rounded-full bg-surface-container px-gutter-md py-2 font-body text-label-md text-on-surface hover:bg-surface-container-high transition-colors">
+              <span data-design-text-token="label-md">Villa Duna</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Cabeçalho da Acomodação -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="prop-eyebrow" class="inline-flex items-center w-fit rounded-full bg-secondary-container px-gutter-md py-1 font-body text-label-sm uppercase tracking-widest text-on-secondary-container" data-design-text-token="label-sm">
+              Vista Panorâmica • Primeira Linha da Lagoa
+            </span>
+            <h1 id="prop-title" class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+              Casa Lagoa Vista
+            </h1>
+            <p id="prop-meta" class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Até 6 hóspedes • 3 Quartos • 2 Casas de banho • Deck privado sobre a lagoa
+            </p>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-tertiary" style="font-size: 20px;" aria-hidden="true">verified</span>
+            <span class="font-body text-label-md text-primary" data-design-text-token="label-md">Reserva Direta • Sem Taxas Ocultas</span>
+          </div>
+        </div>
+
+        <!-- Galeria Fotográfica (4 imagens) -->
+        <section aria-label="Galeria da acomodação" class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+          <div class="md:col-span-7 overflow-hidden rounded-2xl shadow-sm bg-surface-container">
+            <img id="prop-main-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBGass_VIi5Wq6DlG5DhX5iBcoAV-z0eBtyGE8QIy4PxznMo8gpxDzkKWJPBRA6LrZYVyFRC0ol_QIZaJI4ERBNGxAQbYW3v6B5EGUyy1TH8OmHq_kSC66hRqTW26xHtCohsiyU7ZdUO4ZyX-lasfNLPQKxzLlewWiBaJLH6aABUpSlxEquFfWZNPqvyNtkzz23Lxa5vaA7P9M_asyMqDnS71LmygIS4ETgBN_qhOTmlIYG8jcziImSj7M" alt="Vista exterior da Casa Lagoa Vista" class="w-full h-full min-h-80 max-h-[460px] object-cover">
+          </div>
+          <div class="md:col-span-5 grid grid-cols-2 gap-gutter-md">
+            <div class="col-span-2 overflow-hidden rounded-2xl shadow-sm bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAj9gEv9o5_vIEMKNw4yiYl3SAVqP5dXnR5oT061K5P1lr9R7-QoRK-fAHL5Zy-WibJraCb4kDuLC2dv6iMVK2ISON_teuQL0k3zuJmrQP58CUHHqlGDIsBwpqCGzJUUOOng6Vhv9bZK7u8Y55c4KUGGvUKLRG5QckFq7reFxh0Er4_MUOT4JYTZoFq7EBRPN6LkQI4lmpI9KXkHqolLuxkd_1UHSE9BfY8WGvR3JAwOLA2SL58hpOgfK9vKozZwA" alt="Sala de estar luminosa com vista para a lagoa" class="w-full h-52 object-cover">
+            </div>
+            <div class="overflow-hidden rounded-2xl shadow-sm bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWLu6A_n0uhwnS5zGnGl9OEVNDlLX3C0LkfVDt42IthqCPXqBKrqxka2A6H5ZxIM9a26_LygeeTjf3mERvehm-g-NAOQhqEFxrciy2TO3n3yLlI5XZ329hNE5r1jNulgcpd07YOWazxa6rZnTHhtnjCerxmdHKFRf-d5rhdoQIomEc5_ETQS7qXPvM8S7-h9XeR0B4mkBDi1wk_K8K2JHIulJzGL_4DVB7OfxMc_grVxBva8Ms54XF2UzbJsaTuAUUlg" alt="Suíte principal com decoração costeira" class="w-full h-44 object-cover">
+            </div>
+            <div class="overflow-hidden rounded-2xl shadow-sm bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCSNLhW7e1DkArXts4Uf-ivS3xgTv3p7xnDqXn2QcCneWr6My7bdBCw_xlJsAOHeMG2T7X4z0dbpgzqaV6tfaGZ-EIej1PoGfv0R9mBvdd3AUtjXdeA01YHEyvzDxI3RvVeFYcNe4w0l3MussP_HaYcJTPQJvLXkkkZS9ES9dyLqAArcV9jTW_DtOLN1AXea_wfxoFTLsoNlqZgaqe3g14Rw0hjlMIi_MfjOAtCgAexmCeYQYIc1H1r1Il1UA" alt="Terraço com piscina privativa ao pôr do sol" class="w-full h-44 object-cover">
+            </div>
+          </div>
+        </section>
+
+        <!-- Conteúdo Principal + Cartão de Reserva -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Coluna Esquerda: Descrição, Comodidades e Experiências -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+            <section class="flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Sobre este refúgio</h2>
+              <p id="prop-desc" class="font-body text-body-lg text-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+                Desperte com o som suave das águas da lagoa do Bilene. A Casa Lagoa Vista combina arquitetura costeira contemporânea com materiais naturais locais, oferecendo um terraço panorâmico espaçoso, sala de estar aberta para a brisa marinha e acesso direto à margem para banhos matinais ou passeios de caiaque.
+              </p>
+            </section>
+
+            <!-- Comodidades -->
+            <section class="flex flex-col gap-gutter-md pt-gutter-lg border-t border-outline-variant/60">
+              <h2 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Comodidades incluídas</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex items-center gap-gutter-md rounded-2xl bg-surface-container-lowest p-gutter-md shadow-sm">
+                  <span class="h-10 w-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">wifi</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-lg text-primary" data-design-text-token="label-lg">Wi-Fi de Alta Velocidade</span>
+                    <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Cobertura total na casa e deck</span>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-gutter-md rounded-2xl bg-surface-container-lowest p-gutter-md shadow-sm">
+                  <span class="h-10 w-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">ac_unit</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-lg text-primary" data-design-text-token="label-lg">Ar Condicionado</span>
+                    <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Climatização em todas as suítes</span>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-gutter-md rounded-2xl bg-surface-container-lowest p-gutter-md shadow-sm">
+                  <span class="h-10 w-10 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">pool</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-lg text-primary" data-design-text-token="label-lg">Piscina &amp; Jardim Privado</span>
+                    <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Espreguiçadeiras ao ar livre</span>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-gutter-md rounded-2xl bg-surface-container-lowest p-gutter-md shadow-sm">
+                  <span class="h-10 w-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">local_parking</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-lg text-primary" data-design-text-token="label-lg">Estacionamento Seguro</span>
+                    <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Segurança 24h no recinto</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Serviços & Actividades Opcionais -->
+            <section class="rounded-2xl bg-surface-container p-gutter-lg flex flex-col gap-gutter-md">
+              <h3 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Complete a sua estadia</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Ao reservar, pode adicionar passeios de jet-ski na lagoa, excursões de barco ao pôr do sol ou trilhos de mota nas dunas com saída direta do Bilene Hub.
+              </p>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="inline-flex items-center gap-1 rounded-full bg-surface-container-lowest px-gutter-md py-1.5 font-body text-label-sm text-primary" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-tertiary" style="font-size: 16px;" aria-hidden="true">surfing</span>
+                  Jet-ski na Lagoa
+                </span>
+                <span class="inline-flex items-center gap-1 rounded-full bg-surface-container-lowest px-gutter-md py-1.5 font-body text-label-sm text-primary" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-tertiary" style="font-size: 16px;" aria-hidden="true">directions_boat</span>
+                  Passeio de Barco
+                </span>
+                <span class="inline-flex items-center gap-1 rounded-full bg-surface-container-lowest px-gutter-md py-1.5 font-body text-label-sm text-primary" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-tertiary" style="font-size: 16px;" aria-hidden="true">two_wheeler</span>
+                  Motas nas Dunas
+                </span>
+              </div>
+            </section>
+          </div>
+
+          <!-- Coluna Direita: Cartão de Reserva Sticky -->
+          <aside class="lg:col-span-5 lg:sticky lg:top-28 rounded-2xl bg-surface-container-lowest p-gutter-xl shadow-md border border-outline-variant/40 flex flex-col gap-gutter-lg">
+            <div class="flex items-baseline justify-between gap-gutter-sm pb-gutter-md border-b border-outline-variant/50">
+              <div>
+                <span id="prop-price" class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">14.500 MZN</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / noite</span>
+              </div>
+              <span class="inline-flex items-center gap-1 rounded-full bg-tertiary-container px-3 py-1 font-body text-label-sm text-on-tertiary-container" data-design-text-token="label-sm">
+                Disponível
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-1">
+                <span class="font-body text-label-md text-primary" data-design-text-token="label-md">Check-in</span>
+                <input id="summary-checkin" type="date" value="2026-12-26" onchange="updateSummary()" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-sm text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-secondary">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-body text-label-md text-primary" data-design-text-token="label-md">Check-out</span>
+                <input id="summary-checkout" type="date" value="2026-12-29" onchange="updateSummary()" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-sm text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-secondary">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-body text-label-md text-primary" data-design-text-token="label-md">Hóspedes</span>
+              <select id="summary-guests" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-secondary">
+                <option value="2">2 Hóspedes</option>
+                <option value="4" selected>4 Hóspedes</option>
+                <option value="6">6 Hóspedes</option>
+                <option value="8">8 Hóspedes</option>
+              </select>
+            </label>
+
+            <div class="rounded-DEFAULT bg-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between font-body text-body-sm text-on-surface-variant">
+                <span id="summary-nights-label" data-design-text-token="body-sm">14.500 MZN × 3 noites</span>
+                <span id="summary-subtotal" class="tabular-nums" data-design-text-token="body-sm">43.500 MZN</span>
+              </div>
+              <div class="flex items-center justify-between font-body text-label-lg text-primary pt-gutter-xs border-t border-outline-variant/50">
+                <span data-design-text-token="label-lg">Total Estimado</span>
+                <span id="summary-total" class="tabular-nums" data-design-text-token="label-lg">43.500 MZN</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <button type="button" onclick="openBookingModal()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center rounded-full bg-secondary px-gutter-lg py-3.5 font-body text-label-lg text-on-secondary shadow-sm transition-colors duration-state-change hover:bg-turquesa-claro">
+                <span data-design-text-token="label-lg">Reservar Esta Casa</span>
+              </button>
+
+              <a href="https://wa.me/258845339421" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary px-gutter-lg py-3 font-body text-label-lg text-on-primary shadow-sm transition-colors duration-state-change hover:opacity-90">
+                <span class="material-symbols-outlined text-secondary" style="font-size: 20px;" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Falar no WhatsApp</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Booking Modal Overlay -->
+    <div id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 flex items-center justify-center bg-primary/70 p-gutter-md">
+      <div class="w-full max-w-2xl rounded-2xl bg-surface-container-lowest shadow-xl overflow-hidden border border-outline-variant/40">
+        <!-- Modal Header -->
+        <div class="bg-primary px-gutter-xl py-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col">
+            <span class="font-body text-label-sm uppercase tracking-widest text-secondary-container" data-design-text-token="label-sm">Pedido de Reserva • Bilene Hub</span>
+            <h2 id="modal-title" class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Confirmar Estadia — Casa Lagoa Vista</h2>
+          </div>
+          <button type="button" onclick="closeBookingModal()" aria-label="Fechar janela de reserva" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-on-primary hover:bg-white/20 transition-colors">
+            <span class="material-symbols-outlined" style="font-size: 20px;">close</span>
+          </button>
+        </div>
+
+        <!-- Modal Body -->
+        <form class="p-gutter-xl flex flex-col gap-gutter-md" onsubmit="event.preventDefault(); document.getElementById(&#39;modal-success&#39;).classList.remove(&#39;hidden&#39;);">
+          <!-- Resumo da Estadia -->
+          <div class="rounded-DEFAULT bg-surface-container p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col">
+              <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Acomodação &amp; Datas</span>
+              <span id="modal-summary-text" class="font-body text-label-lg text-primary" data-design-text-token="label-lg">Casa Lagoa Vista • 3 noites • 4 Hóspedes</span>
+            </div>
+            <span id="modal-summary-price" class="font-headline text-headline-sm text-primary tabular-nums" data-design-text-token="headline-sm">43.500 MZN</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Nome Completo</span>
+              <input type="text" required placeholder="Ex: Ana Mondlane" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-secondary">
+            </label>
+
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Telefone / WhatsApp</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-on-surface-variant" style="font-size: 18px;">call</span>
+                <input type="tel" required placeholder="+258 84 000 0000" inputmode="tel" class="w-full rounded-DEFAULT border border-outline-variant bg-surface pl-10 pr-gutter-md py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-secondary">
+              </div>
+            </label>
+          </div>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-primary">E-mail (opcional)</span>
+            <input type="email" placeholder="ana@exemplo.co.mz" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-secondary">
+          </label>
+
+          <label class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Experiências &amp; Pedidos Especiais</span>
+            <textarea rows="2" placeholder="Ex: Gostaria de incluir passeio de jet-ski e transfer..." class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-secondary"></textarea>
+          </label>
+
+          <div class="flex flex-col sm:flex-row items-center gap-gutter-md pt-gutter-xs">
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:flex-1 inline-flex items-center justify-center rounded-full bg-secondary px-gutter-lg py-3.5 font-body text-label-lg text-on-secondary shadow-sm hover:bg-turquesa-claro transition-colors">
+              <span data-design-text-token="label-lg">Confirmar Pedido de Reserva</span>
+            </button>
+
+            <a href="https://wa.me/258845339421" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-xs rounded-full bg-primary px-gutter-lg py-3.5 font-body text-label-lg text-on-primary hover:opacity-90 transition-colors">
+              <span class="material-symbols-outlined text-secondary" style="font-size: 18px;" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Via WhatsApp</span>
+            </a>
+          </div>
+
+          <p id="modal-success" class="hidden rounded-DEFAULT bg-tertiary-container px-gutter-md py-3 font-body text-body-sm text-on-tertiary-container" data-design-text-token="body-sm">
+            Pedido enviado com sucesso! A equipa do Bilene Hub confirmará a disponibilidade pelo WhatsApp (+258 84 533 9421).
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer (Shell idêntico ao Desktop) -->
+    <footer class="bg-primary text-on-primary py-section-sm border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-start">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="h-10 w-10 rounded-full bg-on-primary text-primary flex items-center justify-center shrink-0">
+                <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <path d="M16 7C14.2 10 14 14 14.5 18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                  <path d="M16 8.5C13 7 10 8 8.5 10.5M16 8.5C19 7 22 8 23.5 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                  <path d="M7 21.5C9.5 19.5 12 23.5 14.5 21.5C17 19.5 19.5 23.5 22 21.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">BILENE HUB</span>
+            </div>
+            <p class="font-body text-body-sm text-on-primary/80 max-w-xs" data-design-text-token="body-sm">
+              Refúgio de Paz e Sossego na Praia do Bilene, Gaza, Moçambique.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-md uppercase tracking-wider text-secondary-container" data-design-text-token="label-md">Links Rápidos</span>
+            <nav aria-label="Links do rodapé" class="flex flex-col gap-gutter-xs">
+              <a href="../bilene-hub-desktop/BileneHubDesktop.html#inicio" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Início</a>
+              <a href="../bilene-hub-desktop/BileneHubDesktop.html#acomodacoes" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Acomodações</a>
+              <a href="../bilene-hub-desktop/BileneHubDesktop.html#actividades" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Actividades</a>
+              <a href="../bilene-hub-desktop/BileneHubDesktop.html#localizacao" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Localização</a>
+            </nav>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-md uppercase tracking-wider text-secondary-container" data-design-text-token="label-md">Contactos</span>
+            <p class="font-body text-body-sm text-on-primary/85 tabular-nums" data-design-text-token="body-sm">+258 84 533 9421 | +258 84 912 5615</p>
+            <p class="font-body text-body-sm text-on-primary/85" data-design-text-token="body-sm">Instagram: @BileneHub</p>
+            <p class="font-body text-body-sm text-on-primary/85" data-design-text-token="body-sm">Praia do Bilene, Gaza, Moçambique</p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-white/15 flex items-center justify-between">
+          <p class="font-body text-body-sm text-on-primary/75" data-design-text-token="body-sm">
+            © 2026 Bilene Hub — Refúgio de Paz e Sossego. Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="9930b20884b303a2===../../images/casa_lagoa_vista.jpg|||5dc34433108cedc1===../../images/refugio_tropical.jpg|||567d2a45f38225f5===../../images/villa_duna.jpg">
+    const properties = {
+      lagoa: {
+        title: 'Casa Lagoa Vista',
+        eyebrow: 'Vista Panorâmica • Primeira Linha da Lagoa',
+        meta: 'Até 6 hóspedes • 3 Quartos • 2 Casas de banho • Deck privado sobre a lagoa',
+        price: 14500,
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBGass_VIi5Wq6DlG5DhX5iBcoAV-z0eBtyGE8QIy4PxznMo8gpxDzkKWJPBRA6LrZYVyFRC0ol_QIZaJI4ERBNGxAQbYW3v6B5EGUyy1TH8OmHq_kSC66hRqTW26xHtCohsiyU7ZdUO4ZyX-lasfNLPQKxzLlewWiBaJLH6aABUpSlxEquFfWZNPqvyNtkzz23Lxa5vaA7P9M_asyMqDnS71LmygIS4ETgBN_qhOTmlIYG8jcziImSj7M',
+        desc: 'Desperte com o som suave das águas da lagoa do Bilene. A Casa Lagoa Vista combina arquitetura costeira contemporânea com materiais naturais locais, oferecendo um terraço panorâmico espaçoso, sala de estar aberta para a brisa marinha e acesso direto à margem.'
+      },
+      tropical: {
+        title: 'Refúgio Tropical',
+        eyebrow: 'Jardim Privado • Piscina Serena',
+        meta: 'Até 4 hóspedes • 2 Suítes • Jardim tropical privativo • Piscina exclusiva',
+        price: 11800,
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDIL-FU2hW7OwvWefpEWwgWfSSaSCmX7MXDOB8Cttoap7U0m5fauQG-safwbOsoJme2hzIjuYQQZdGn9UcO96tO5xFAuDM1f2zR5ItvhPgOf1sISa9En9bOA3lLgal_FTPhIpWrpqPuwsZZsVNpSeL1eUAW_PVJgvj0wIL-JvVjsH9lrSZn6D5oQ_5iNAbxTrrydWnt3oztvjxW5Arw52sFVXzuKmrqqYaPau0lib0_jEwgMdFJM-X0jvg',
+        desc: 'Envolvida por palmeiras e vegetação nativa exuberante, a suíte Refúgio Tropical foi desenhada para casais e pequenas famílias que procuram privacidade total, banhos relaxantes na piscina privativa e manhãs tranquilas no jardim.'
+      },
+      duna: {
+        title: 'Villa Duna',
+        eyebrow: 'Junto às Dunas • 3 Suítes Amplas',
+        meta: 'Até 8 hóspedes • 3 Suítes • Área gourmet • Vista lagoa e dunas',
+        price: 18500,
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCMur3hn89jo6Wwsz9nton-aFtu3pTfZPcxuDBveK5GgJPSFvwxq7u1ikr7ocJ3FnsFPM5zceGuKu7EKjeTyOi21e9hDz1SRCnVHZbV-cUqRG5wTr95Lo95NAGXM3jTtM1DBwrjgldj_I-cHV5gq_9loe1UBTp1qo7uojl06C5vQD7QHvMldu6jQH9SKLdocTVbCbhuA55LPmj3ccFt9-p8wQuFc-NyDNdyAIRQIkmTuFdcfg',
+        desc: 'Ideal para grupos de amigos ou famílias alargadas, a Villa Duna ergue-se junto às dunas douradas com amplas portas de vidro, terraço de madeira para refeições ao pôr do sol e acesso rápido às trilhas off-road.'
+      }
+    };
+    let activeKey = 'lagoa';
+
+    function selectProperty(key) {
+      activeKey = key;
+      const p = properties[key];
+      document.getElementById('prop-title').textContent = p.title;
+      document.getElementById('prop-eyebrow').textContent = p.eyebrow;
+      document.getElementById('prop-meta').textContent = p.meta;
+      document.getElementById('prop-desc').textContent = p.desc;
+      document.getElementById('prop-main-img').src = p.img;
+      document.getElementById('prop-price').textContent = p.price.toLocaleString('pt-PT') + ' MZN';
+      document.getElementById('modal-title').textContent = 'Confirmar Estadia — ' + p.title;
+      ['lagoa', 'tropical', 'duna'].forEach(k => {
+        const btn = document.getElementById('tab-' + k);
+        btn.className = k === key
+          ? 'rounded-full bg-primary px-gutter-md py-2 font-body text-label-md text-on-primary shadow-sm transition-colors'
+          : 'rounded-full bg-surface-container px-gutter-md py-2 font-body text-label-md text-on-surface hover:bg-surface-container-high transition-colors';
+      });
+      updateSummary();
+    }
+
+    function updateSummary() {
+      const p = properties[activeKey];
+      const d1 = new Date(document.getElementById('summary-checkin').value);
+      const d2 = new Date(document.getElementById('summary-checkout').value);
+      const nights = Math.max(1, Math.round((d2 - d1) / (1000 * 60 * 60 * 24)) || 3);
+      const guests = document.getElementById('summary-guests').value;
+      const total = p.price * nights;
+      document.getElementById('summary-nights-label').textContent = p.price.toLocaleString('pt-PT') + ' MZN × ' + nights + ' noites';
+      document.getElementById('summary-subtotal').textContent = total.toLocaleString('pt-PT') + ' MZN';
+      document.getElementById('summary-total').textContent = total.toLocaleString('pt-PT') + ' MZN';
+      document.getElementById('modal-summary-text').textContent = p.title + ' • ' + nights + ' noites • ' + guests + ' Hóspedes';
+      document.getElementById('modal-summary-price').textContent = total.toLocaleString('pt-PT') + ' MZN';
+    }
+
+    function openBookingModal() {
+      updateSummary();
+      document.getElementById('booking-modal').classList.remove('hidden');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('booking-modal').classList.add('hidden');
+    }
+  </script>
+
+
+</body></html>

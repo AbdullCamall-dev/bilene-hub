@@ -1,0 +1,432 @@
+<!DOCTYPE html><html lang="pt" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria de Actividades &amp; Experiências | Bilene Hub</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-oceano-profundo': '#0B3C5D',
+        'turquesa-lagoa': '#2EC4B6',
+        'turquesa-claro': '#48CAE4',
+        'bege-areia': '#F4EBD0',
+        'branco-quente': '#FAF7F2',
+        'verde-tropical': '#1B7A43',
+        'texto-escuro': '#1E293B',
+        'white': '#FFFFFF',
+        'primary': '#0B3C5D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#CEE5FF',
+        'on-primary-container': '#001D32',
+        'secondary': '#2EC4B6',
+        'on-secondary': '#00201D',
+        'secondary-container': '#B3FFF4',
+        'on-secondary-container': '#00201D',
+        'tertiary': '#1B7A43',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#C3FFCE',
+        'on-tertiary-container': '#00210D',
+        'surface': '#FAF7F2',
+        'on-surface': '#1E293B',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F3F0EB',
+        'surface-container': '#F4EBD0',
+        'surface-container-high': '#E5E2DD',
+        'on-surface-variant': '#474743',
+        'outline': '#787773',
+        'outline-variant': '#C8C6C2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-on-secondary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Navbar (Shell idêntico ao Desktop) -->
+    <header id="site-header" class="sticky top-0 inset-x-0 z-40 bg-primary border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../bilene-hub-desktop/BileneHubDesktop.html#inicio" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary rounded-full">
+          <div class="h-11 w-11 rounded-full bg-secondary flex items-center justify-center text-on-secondary shadow-sm shrink-0">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.35"></circle>
+              <path d="M16 7C14.2 10 14 14 14.5 18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+              <path d="M16 8.5C13 7 10 8 8.5 10.5M16 8.5C19 7 22 8 23.5 10.5M16 8.5C14.5 5.5 11.5 5 9.5 6.5M16 8.5C17.5 5.5 20.5 5 22.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M7 21.5C9.5 19.5 12 23.5 14.5 21.5C17 19.5 19.5 23.5 22 21.5C23.5 20.3 24.5 20.5 25 21.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+              <path d="M9 25C11.5 23.5 14 26.5 16.5 25C19 23.5 21.5 26.5 23.5 25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-label-lg tracking-wider text-on-primary uppercase" data-design-text-token="label-lg">BILENE HUB</span>
+            <span class="font-body text-label-sm text-secondary-container" data-design-text-token="label-sm">BH • Praia do Bilene</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#inicio" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Início</a>
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#acomodacoes" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Acomodações</a>
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#actividades" class="font-body text-label-lg text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Actividades</a>
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#galeria" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Galeria</a>
+          <a href="../bilene-hub-desktop/BileneHubDesktop.html#localizacao" class="font-body text-label-lg text-on-primary hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Localização</a>
+        </nav>
+
+        <a href="../accommodation-details-desktop/AccommodationDetailsDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-secondary px-gutter-lg py-3 font-body text-label-lg text-on-secondary shadow-sm transition-colors duration-state-change ease-state-change hover:bg-turquesa-claro shrink-0">
+          <span data-design-text-token="label-lg">Reservar Agora</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Cabeçalho da Galeria -->
+      <section class="py-section-sm bg-surface-container">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="inline-flex items-center w-fit rounded-full bg-secondary-container px-gutter-md py-1 font-body text-label-sm uppercase tracking-widest text-on-secondary-container" data-design-text-token="label-sm">
+                Experiências na Praia do Bilene
+              </span>
+              <h1 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+                Galeria de Actividades &amp; Aventuras
+              </h1>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Explore as águas cristalinas da lagoa, os trilhos pelas dunas douradas e os momentos serenos ao pôr do sol em Moçambique.
+              </p>
+            </div>
+
+            <a href="https://wa.me/258845339421" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary px-gutter-lg py-3.5 font-body text-label-lg text-on-primary shadow-sm hover:opacity-90 transition-colors shrink-0">
+              <span class="material-symbols-outlined text-secondary" style="font-size: 20px;" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Personalizar Experiência no WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Filtros de Categoria -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Filtrar actividades">
+            <button type="button" onclick="filterActivities(&#39;all&#39;)" id="filter-all" class="rounded-full bg-primary px-gutter-lg py-2.5 font-body text-label-md text-on-primary shadow-sm transition-colors">
+              <span data-design-text-token="label-md">Todas (6)</span>
+            </button>
+            <button type="button" onclick="filterActivities(&#39;aquatic&#39;)" id="filter-aquatic" class="rounded-full bg-surface-container-lowest px-gutter-lg py-2.5 font-body text-label-md text-on-surface hover:bg-surface-container-high transition-colors">
+              <span data-design-text-token="label-md">Aquáticas</span>
+            </button>
+            <button type="button" onclick="filterActivities(&#39;dunes&#39;)" id="filter-dunes" class="rounded-full bg-surface-container-lowest px-gutter-lg py-2.5 font-body text-label-md text-on-surface hover:bg-surface-container-high transition-colors">
+              <span data-design-text-token="label-md">Dunas &amp; Terra</span>
+            </button>
+            <button type="button" onclick="filterActivities(&#39;sunset&#39;)" id="filter-sunset" class="rounded-full bg-surface-container-lowest px-gutter-lg py-2.5 font-body text-label-md text-on-surface hover:bg-surface-container-high transition-colors">
+              <span data-design-text-token="label-md">Pôr do Sol &amp; Lazer</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Grelha da Galeria de Experiências -->
+      <section class="py-section-lg bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch">
+
+            <!-- 1. Jet-ski -->
+            <article data-category="aquatic" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="activity-card h-full flex flex-col justify-between overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhuxs-t1wOAXvBWbscawcE5gtpTthlQatIW-gELgPdEdcLKj4eegQlI73-MAuQAfS64SnYVfiQyiYxBkGtKxnfg4iTFeN0UoKcoSAoBiiDhHPVoMsZTi8d4OEnlQ7CsdWjRERNdEiaf2BwbkUru01IErbF-1k4UjcOP8kWjb9wwg2vhKSNwJaKOwiCem6m-eRtgVnk6LNZkGMSuaCTRwLb9AvHSdcb4xZ0oOwa5tRRysS02R2iueYsMA" alt="Passeios de Jet-ski emocionantes na lagoa do Bilene" class="h-full w-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-secondary-container px-3 py-1 font-body text-label-sm text-on-secondary-container" data-design-text-token="label-sm">
+                      Aquáticas
+                    </span>
+                    <span class="font-body text-label-md text-primary tabular-nums" data-design-text-token="label-md">3.500 MZN • 45 min</span>
+                  </div>
+                  <h2 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Passeios de Jet-ski na Lagoa</h2>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Adrenalina segura nas águas abertas e mornas da lagoa, com coletes e instrução incluídos.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg">
+                <a href="https://wa.me/258845339421" class="w-full inline-flex items-center justify-center rounded-full bg-primary px-gutter-lg py-3 font-body text-label-lg text-on-primary hover:opacity-90 transition-colors">
+                  <span data-design-text-token="label-lg">Agendar no WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 2. Barco -->
+            <article data-category="aquatic" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="activity-card h-full flex flex-col justify-between overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDc1jDCsgqQ67iANSTZ8ZryiaRY_0nhzV1-f7PZmAntxHWsuDBi-VP2aqufkU64yI7VomAoIyQkM0DS9KzgC7-hwS13nM5FqVACD3avuDrKZEs7jvJe5Et2tMiaQgoiKcT8hRw50gAJCKHgp-bQc6i_bdt8NJzuGgQ2muADB3YkrLTdbqLXSfQ_3TGh6y9KxeKjZczmIsiSlswTIfkEpyF8IRq2qAW_jU5opU07qZQnhIv0C1og0g" alt="Passeios de Barco e observação da natureza" class="h-full w-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-secondary-container px-3 py-1 font-body text-label-sm text-on-secondary-container" data-design-text-token="label-sm">
+                      Aquáticas
+                    </span>
+                    <span class="font-body text-label-md text-primary tabular-nums" data-design-text-token="label-md">6.000 MZN • 2 horas</span>
+                  </div>
+                  <h2 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Passeios de Barco &amp; Natureza</h2>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Travessia tranquila até à barra do Bilene para observação de aves costeiras e banhos em águas rasas.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg">
+                <a href="https://wa.me/258845339421" class="w-full inline-flex items-center justify-center rounded-full bg-primary px-gutter-lg py-3 font-body text-label-lg text-on-primary hover:opacity-90 transition-colors">
+                  <span data-design-text-token="label-lg">Agendar no WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 3. Motas nas Dunas -->
+            <article data-category="dunes" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="activity-card h-full flex flex-col justify-between overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDab0r9wF03Wn-EqHgSeLEpmU58vKD3BqXigaJCQtPe645MrBPcq936DZVqH2eemnEKRMx6_NAL2I08HOAq3-8xN7_FZLxSn5uUFHC4LCAfdXK0lSQg6---JcLJBa07PNBKIHqIrPS8sRFu5qNoLY4ct-2lEdRT0gsaCry4kBd2Nm_cSjf-m8iiw8X8kyC-MxCrDPBdk5g3ewGVa-0SU4uBo_Oz5oxC9AWCBq1MGab5dadnnnbUBpJKliOtQA" alt="Excursões de Motas off-road nas dunas" class="h-full w-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-tertiary-container px-3 py-1 font-body text-label-sm text-on-tertiary-container" data-design-text-token="label-sm">
+                      Dunas &amp; Terra
+                    </span>
+                    <span class="font-body text-label-md text-primary tabular-nums" data-design-text-token="label-md">4.800 MZN • 1h30</span>
+                  </div>
+                  <h2 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Excursões de Motas nas Dunas</h2>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Percursos guiados pelas dunas douradas com miradouros naturais sobre o Oceano Índico e a lagoa.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg">
+                <a href="https://wa.me/258845339421" class="w-full inline-flex items-center justify-center rounded-full bg-primary px-gutter-lg py-3 font-body text-label-lg text-on-primary hover:opacity-90 transition-colors">
+                  <span data-design-text-token="label-lg">Agendar no WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 4. Caiaque -->
+            <article data-category="aquatic" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="activity-card h-full flex flex-col justify-between overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAu18wd5r9H-3JHkPC-eMkcaTGzu6USjYe7brmruqATsn7a0EX41bCva8kHyjrqjsWlLN7Cc7yHaisMZzUWSr9vy9o2s9QikMfcyFNPp_1AurN0JHHWX3zsNOb8sLnnC-9pPrkSCC6AeZMJXD_-NIkAdpgkUePH5EAyqX5v1yduclX80XNmcceFYQ9Nn93buT2LAy9EuYF73oIysD2X2SvOAZnpoupFth3nOi1TOd6Xopky_tiSwzCz2uDreVAGMCzx" alt="Caiaque nas águas calmas da lagoa" class="h-full w-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-secondary-container px-3 py-1 font-body text-label-sm text-on-secondary-container" data-design-text-token="label-sm">
+                      Aquáticas
+                    </span>
+                    <span class="font-body text-label-md text-primary tabular-nums" data-design-text-token="label-md">1.800 MZN • 1 hora</span>
+                  </div>
+                  <h2 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Caiaque ao Amanhecer</h2>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Remada serena pelas margens verdes da lagoa ao nascer do sol, ideal para casais e famílias.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg">
+                <a href="https://wa.me/258845339421" class="w-full inline-flex items-center justify-center rounded-full bg-primary px-gutter-lg py-3 font-body text-label-lg text-on-primary hover:opacity-90 transition-colors">
+                  <span data-design-text-token="label-lg">Agendar no WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 5. Cruzeiro Pôr do Sol -->
+            <article data-category="sunset" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="activity-card h-full flex flex-col justify-between overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCy2yhOXX5XtSOSHRpAGoD_7yulLaHbttec92wUgZZxlaKGGEt3FyakYIdIZnv9pHulYkyr31dZZaWH6-tSM_EG2SQQ9jf3EzJz5HkZPIgYjOCCCRXZaAgrZBXB7XMSSFmQ7HDx-E2zd8xW0Yi4mSaxeAB7SzmpQQNROuKFMk-AfWxgsYpy_4C1BSYLbmCKuQ1PWG9FW3MNjYqL-nwwOYoCTPmo0GGMPRI7U6AwNKd3A_QZkzgcEAm8QbpWZEf66oo" alt="Cruzeiro ao pôr do sol na lagoa do Bilene" class="h-full w-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-primary-container px-3 py-1 font-body text-label-sm text-on-primary-container" data-design-text-token="label-sm">
+                      Pôr do Sol &amp; Lazer
+                    </span>
+                    <span class="font-body text-label-md text-primary tabular-nums" data-design-text-token="label-md">7.500 MZN • 2 horas</span>
+                  </div>
+                  <h2 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Cruzeiro ao Pôr do Sol</h2>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Passeio exclusivo ao entardecer com bebidas frescas a bordo enquanto o céu reflete na lagoa.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg">
+                <a href="https://wa.me/258845339421" class="w-full inline-flex items-center justify-center rounded-full bg-primary px-gutter-lg py-3 font-body text-label-lg text-on-primary hover:opacity-90 transition-colors">
+                  <span data-design-text-token="label-lg">Agendar no WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 6. Piquenique na Areia -->
+            <article data-category="sunset" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="activity-card h-full flex flex-col justify-between overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm transition-transform duration-surface-enter hover:-translate-y-1">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBCJ3LunFyJcaUv1LUIa5e7aPoUoWGzbopRve_A4FUWl8XLc8L1OTx_iJmk_ywCMg6BHCmAC9UqHTKcudgvx2q-qjHW6Rstizz0WfF9jTrTw2dWg89HvgpOuaYgyTBTowFgS-CtCWqG_IcU-lUp0GTznjOWr76BumWTCH9MiBz4pgtyM_bP2TWhTHcVPbsZ3W63Qr5WN7D_TrhNVlTxp91dxKVp33tbfgXCZNvXZRR6fopwSiQt-XZPzd9fz7VO" alt="Piquenique privado nos bancos de areia" class="h-full w-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-primary-container px-3 py-1 font-body text-label-sm text-on-primary-container" data-design-text-token="label-sm">
+                      Pôr do Sol &amp; Lazer
+                    </span>
+                    <span class="font-body text-label-md text-primary tabular-nums" data-design-text-token="label-md">5.200 MZN • 3 horas</span>
+                  </div>
+                  <h2 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Piquenique no Banco de Areia</h2>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Montagem privada com almofadas de linho, frutas tropicais frescas e sombra à beira da água.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg">
+                <a href="https://wa.me/258845339421" class="w-full inline-flex items-center justify-center rounded-full bg-primary px-gutter-lg py-3 font-body text-label-lg text-on-primary hover:opacity-90 transition-colors">
+                  <span data-design-text-token="label-lg">Agendar no WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Shell idêntico ao Desktop) -->
+    <footer class="bg-primary text-on-primary py-section-sm border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-start">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="h-10 w-10 rounded-full bg-on-primary text-primary flex items-center justify-center shrink-0">
+                <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <path d="M16 7C14.2 10 14 14 14.5 18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                  <path d="M16 8.5C13 7 10 8 8.5 10.5M16 8.5C19 7 22 8 23.5 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                  <path d="M7 21.5C9.5 19.5 12 23.5 14.5 21.5C17 19.5 19.5 23.5 22 21.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">BILENE HUB</span>
+            </div>
+            <p class="font-body text-body-sm text-on-primary/80 max-w-xs" data-design-text-token="body-sm">
+              Refúgio de Paz e Sossego na Praia do Bilene, Gaza, Moçambique.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-md uppercase tracking-wider text-secondary-container" data-design-text-token="label-md">Links Rápidos</span>
+            <nav aria-label="Links do rodapé" class="flex flex-col gap-gutter-xs">
+              <a href="../bilene-hub-desktop/BileneHubDesktop.html#inicio" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Início</a>
+              <a href="../bilene-hub-desktop/BileneHubDesktop.html#acomodacoes" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Acomodações</a>
+              <a href="../bilene-hub-desktop/BileneHubDesktop.html#actividades" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Actividades</a>
+              <a href="../bilene-hub-desktop/BileneHubDesktop.html#localizacao" class="font-body text-body-sm text-on-primary/85 hover:text-secondary transition-colors" data-design-text-token="body-sm">Localização</a>
+            </nav>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-md uppercase tracking-wider text-secondary-container" data-design-text-token="label-md">Contactos</span>
+            <p class="font-body text-body-sm text-on-primary/85 tabular-nums" data-design-text-token="body-sm">+258 84 533 9421 | +258 84 912 5615</p>
+            <p class="font-body text-body-sm text-on-primary/85" data-design-text-token="body-sm">Instagram: @BileneHub</p>
+            <p class="font-body text-body-sm text-on-primary/85" data-design-text-token="body-sm">Praia do Bilene, Gaza, Moçambique</p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-white/15 flex items-center justify-between">
+          <p class="font-body text-body-sm text-on-primary/75" data-design-text-token="body-sm">
+            © 2026 Bilene Hub — Refúgio de Paz e Sossego. Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function filterActivities(cat) {
+      document.querySelectorAll('.activity-card').forEach(card => {
+        if (cat === 'all' || card.dataset.category === cat) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+      ['all', 'aquatic', 'dunes', 'sunset'].forEach(k => {
+        const btn = document.getElementById('filter-' + k);
+        btn.className = k === cat
+          ? 'rounded-full bg-primary px-gutter-lg py-2.5 font-body text-label-md text-on-primary shadow-sm transition-colors'
+          : 'rounded-full bg-surface-container-lowest px-gutter-lg py-2.5 font-body text-label-md text-on-surface hover:bg-surface-container-high transition-colors';
+      });
+    }
+  </script>
+
+
+</body></html>

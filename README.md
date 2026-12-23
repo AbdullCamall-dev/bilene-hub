@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bilene Hub
 
-## Getting Started
+Website do Bilene Hub — alojamentos e experiências na Praia do Bilene, Gaza, Moçambique.
 
-First, run the development server:
+## Stack
+
+- Next.js 16 (App Router) e TypeScript
+- Tailwind CSS, shadcn/ui e Lucide Icons
+- Framer Motion
+- `next/image` e `next/font` (Playfair Display e Plus Jakarta Sans)
+
+## Comandos
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run lint
+npm run build
+npm run start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Variáveis de ambiente
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Crie `.env.local` para definir a origem canónica em produção:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+NEXT_PUBLIC_SITE_URL=https://www.exemplo.com
+```
 
-## Learn More
+Esta variável é usada por `metadataBase`, `sitemap.xml` e `robots.txt`. Localmente, o fallback é `http://localhost:3000`.
 
-To learn more about Next.js, take a look at the following resources:
+## Estrutura
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+design-stitch/       Exports Stitch de referência (não alterar)
+public/images/       Imagens locais organizadas por hero, accommodations e activities
+src/app/             Rotas, metadata, sitemap, robots e páginas de erro
+src/components/      Layout global, secções e componentes por domínio
+src/config/          Configuração centralizada do site
+src/data/            Dados de acomodações e actividades
+src/lib/             Utilitários de reservas e formatação
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## SEO e rotas
 
-## Deploy on Vercel
+- `/`, `/acomodacoes` e `/actividades` possuem metadata específica e OpenGraph.
+- `sitemap.xml` inclui apenas estas rotas canónicas. Estados de filtro e selecção por query string não são conteúdo indexável distinto.
+- `robots.txt` permite a indexação pública.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## TODOs para confirmação do cliente
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Confirmar preços, disponibilidade e condições comerciais antes da publicação.
+- Substituir imagens secundárias provisórias do Refúgio Tropical e da Villa Duna.
+- Confirmar número de casas de banho, comodidades e descrição final de cada casa.
+- Confirmar horários, limites de participantes e preços finais das experiências.
+- Definir domínio de produção em `NEXT_PUBLIC_SITE_URL`.

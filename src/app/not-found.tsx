@@ -1,0 +1,6 @@
+import Link from "next/link";
+import { Compass } from "lucide-react";
+
+export default function NotFound() {
+  return <section className="flex min-h-[70vh] items-center bg-warm px-5 py-28 sm:px-8"><div className="mx-auto max-w-xl text-center"><Compass className="mx-auto size-12 text-tropical" aria-hidden="true" /><p className="mt-6 text-sm font-bold tracking-[0.18em] text-tropical uppercase">Erro 404</p><h1 className="mt-3 font-heading text-4xl text-ocean sm:text-5xl">Este caminho não chega ao Bilene</h1><p className="mt-5 text-lg leading-8 text-ocean/75">A página que procura não existe ou pode ter mudado de lugar.</p><div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row"><Link href="/" className="rounded-full bg-ocean px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-ocean/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turquoise focus-visible:ring-offset-2">Voltar ao início</Link><Link href="/acomodacoes" className="rounded-full border border-ocean/20 px-6 py-3 text-sm font-bold text-ocean transition-colors hover:bg-sand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turquoise">Ver acomodações</Link></div></div></section>;
+}
